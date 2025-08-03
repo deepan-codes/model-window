@@ -1,0 +1,47 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+.pop-window {
+  background-color: #fff;
+  color: black;
+  width: 30rem;
+  height: 15rem;
+  position: absolute;
+  top: 20%;
+  left: 30%;
+  z-index: 10;
+  box-shadow: 0 0 20px #fff;
+  position: relative;
+}
+body {
+  background: linear-gradient(green, orange);
+  background-repeat: no-repeat;
+  height: 100vh;
+  position: relative;
+}
+.btn {
+  background-color: aliceblue;
+  border: none;
+  padding: 10px 15px;
+  border: 2px solid black;
+  border-radius: 25%;
+}
+.hidden {
+  display: none;
+}
+.external-window {
+  backdrop-filter: blur(2px);
+  background-color: #00000044;
+  width: 100%;
+  height: 100vh;
+  z-index: 5;
+  position: absolute;
+  top: 0%;
+  left: 0%;
+}
+.close {
+  position: absolute;
+  top: 0%;
+  right: 0%;
+}
